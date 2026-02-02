@@ -6,19 +6,19 @@
 
 INSERT INTO ecommerce.users (email, password_hash, first_name, last_name, role) VALUES
 -- Administrateur
-('admin@ecommerce.com', '$2b$10$YourHashedPasswordHere', 'Admin', 'System', 'admin'),
+('admin@ecommerce.com', 'password123', 'Admin', 'System', 'admin'),
 
 -- Utilisateurs normaux
-('john.doe@email.com', '$2b$10$YourHashedPasswordHere', 'John', 'Doe', 'user'),
-('jane.smith@email.com', '$2b$10$YourHashedPasswordHere', 'Jane', 'Smith', 'user'),
-('mike.wilson@email.com', '$2b$10$YourHashedPasswordHere', 'Mike', 'Wilson', 'user'),
-('sarah.johnson@email.com', '$2b$10$YourHashedPasswordHere', 'Sarah', 'Johnson', 'user'),
-('david.brown@email.com', '$2b$10$YourHashedPasswordHere', 'David', 'Brown', 'user'),
-('emma.davis@email.com', '$2b$10$YourHashedPasswordHere', 'Emma', 'Davis', 'user'),
-('lucas.martin@email.com', '$2b$10$YourHashedPasswordHere', 'Lucas', 'Martin', 'user'),
-('olivia.garcia@email.com', '$2b$10$YourHashedPasswordHere', 'Olivia', 'Garcia', 'user'),
-('noah.rodriguez@email.com', '$2b$10$YourHashedPasswordHere', 'Noah', 'Rodriguez', 'user'),
-('ava.martinez@email.com', '$2b$10$YourHashedPasswordHere', 'Ava', 'Martinez', 'user')
+('john.doe@email.com', 'password123', 'John', 'Doe', 'user'),
+('jane.smith@email.com', 'password123', 'Jane', 'Smith', 'user'),
+('mike.wilson@email.com', 'password123', 'Mike', 'Wilson', 'user'),
+('sarah.johnson@email.com', 'password123', 'Sarah', 'Johnson', 'user'),
+('david.brown@email.com', 'password123', 'David', 'Brown', 'user'),
+('emma.davis@email.com', 'password123', 'Emma', 'Davis', 'user'),
+('lucas.martin@email.com', 'password123', 'Lucas', 'Martin', 'user'),
+('olivia.garcia@email.com', 'password123', 'Olivia', 'Garcia', 'user'),
+('noah.rodriguez@email.com', 'password123', 'Noah', 'Rodriguez', 'user'),
+('ava.martinez@email.com', 'password123', 'Ava', 'Martinez', 'user')
 ON CONFLICT (email) DO NOTHING;
 
 -- Afficher les utilisateurs créés
